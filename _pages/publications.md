@@ -21,12 +21,15 @@ author_profile: true
  
 <!---[46] GB Rehm, **C. Wang**, I Cortes-Puch, CN Chuah, J Adams. [_Deep Learning-Based Detection of the Acute Respiratory Distress Syndrome: What Are the Models Learning?_](https://arxiv.org/pdf/2109.12323) arXiv preprint arXiv:2109.12323.---> 
 
-[48] J. Cai, Z. Su, **C. Wang**<sup>*</sup> "[Particle Dynamics of Flow Matching and Classifier-Free Guidance from a Stagewise Geometry Perspective](https://arxiv.org/abs/2609.06947)" arXiv, 2026. 
+[49] J. Cai, Z. Su, **C. Wang**<sup>*</sup> "[Particle Dynamics of Flow Matching and Classifier-Free Guidance from a Stagewise Geometry Perspective](https://arxiv.org/abs/2609.06947)" arXiv, 2026. 
 
 
 ## Accepted/Published
 
-[47] Z.Yan, T. Wang, J. Li, **C. Wang**<sup>*</sup>, “_Unbiased risk estimation for multiplicative noise removal_”, SIAM Journal on Imaging Sciences, (to appear)
+[48] T. Wang, Z. Yan, H. Pan, K. Zhang, M. Ng, J. Zhang<sup>*</sup>, X. Yu<sup>*</sup>, **C. Wang**<sup>*</sup>, J. Li<sup>*</sup>. “Protocol for CANet-based deformation-corrected chemical mapping in X-ray spectro-tomography”, STAR Protocols (Cell Press), (to appear).
+
+
+[47] Z.Yan, T. Wang, J. Li, **C. Wang**<sup>*</sup>, “_Unbiased risk estimation for multiplicative noise removal_”, SIAM Journal on Imaging Sciences, (to appear).
 
 
 [46]	Z. Yan, T. Wang,  **C. Wang**<sup>*</sup>, J. Li<sup>*</sup>, “_Unbiased and Nonlocal Linear Regression for Video Denoising under Multiplicative Noise_” Journal of Mathematical Imaging and Vision.

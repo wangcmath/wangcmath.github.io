@@ -39,3 +39,31 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+// Publication topic colors match the CV.
+.publication-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1.25em;
+  padding: 0;
+  list-style: none;
+}
+
+.publication-topic {
+  display: inline-block;
+  padding: 0.05em 0.4em;
+  border-radius: 0.2em;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 0;
+}
+
+@each $topic, $color in (d: #a32353, i: #924012, t: #245494, c: #006658, s: #6e4192) {
+  .topic-#{$topic} {
+    color: $color;
+  }
+
+  .publication-topic.topic-#{$topic} {
+    background-color: mix(#fff, $color, 92%);
+  }
+}
